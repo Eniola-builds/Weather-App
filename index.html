@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weather App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<div class="header-container">
+<h1>Weather App</h1>
+
+<div class="search-box">
+<input type="text" id="cityInput" placeholder="Enter city...">
+<button type="submit" id="searchBtn">Search</button>
+</div>
+
+
+</div>
+</header>
+
+<main class="app-container">
+
+<div id="loading">Loading...</div>
+
+<div id="error"></div>
+
+<section class="hero">
+
+<div id="weatherIcon" class="icon">☀</div>
+
+<h2 id="cityName">Search a city</h2>
+
+<h3 id="country">search a country</h3>
+
+<h1 id="temperature">--</h1>
+
+<p id="description">Weather Description</p>
+
+</section>
+
+<section class="stats">
+
+<div class="card">
+<h3>Humidity</h3>
+<p id="humidity">--</p>
+</div>
+
+<div class="card">
+<h3>Wind Speed</h3>
+<p id="wind">--</p>
+</div>
+
+<div class="card">
+<h3>UV Index</h3>
+<p id="uv">N/A</p>
+</div>
+
+</section>
+
+<h2 class="forecast-title">
+5-Day Forecast
+</h2>
+
+<section
+id="forecast-container"
+class="forecast">
+
+</section>
+
+<div id="history"></div>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
